@@ -32,7 +32,7 @@ This was initally created out of curiosity and exploring more about using HTTP R
 
 2) Modify `os.getcwd()` beforehand to change the current directory, this folder is where backups are saved to by default.
 
-    - Use `oc.chdir(new_path)`
+    - Use `oc.chdir(NEW_PATH)`
 
 3) Make sure you have user permissions set up in Firebase rules; if you wish to have this module in a game or project where users have this downloaded. This is so users can't update nodes they shouldn't have access to. 
     - Read more at: [Firebase Realtime Database Security Rules](https://firebase.google.com/docs/database/security)
