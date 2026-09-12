@@ -90,13 +90,14 @@ class FirebaseTools:
                     merged = {**nodeData, **newInfo}
 
                self.localDB[nodeName] = merged          
-
+          dataURL = self.getPath(nodeName) + self.linkEnd
+          
           if clearNode:
-               data = delete(self.getPath(nodeName) + self.linkEnd)
+               data = delete(dataURL)
           elif amendNode:
-               data = patch(self.getPath(nodeName) + self.linkEnd, json=nodeData)
+               data = patch(dataURL, json=nodeData)
           else:
-               data = put(self.getPath(nodeName) + self.linkEnd, json=nodeData)
+               data = put(dataURL, json=nodeData)
 
           if data.status_code != 200:
                dprint(f"Error Setting Value: {data.status_code}")
